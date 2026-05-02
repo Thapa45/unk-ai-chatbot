@@ -1,0 +1,151 @@
+# === GENERAL ===
+university_name=University of Nebraska at Kearney
+location=2504 9th Ave, Kearney, NE 68849
+phone=308-865-8441
+website=https://www.unk.edu
+motto=Where the World Comes to Learn
+founded=1905
+student_population=Approximately 7,000 students
+
+# === ACADEMICS ===
+colleges=College of Arts & Sciences, College of Business & Technology, College of Education, College of Fine Arts & Humanities
+undergraduate_majors=81 undergraduate majors
+graduate_majors=32 graduate programs
+pre_professional=23 pre-professional programs
+student_faculty_ratio=19:1 student-faculty ratio
+research_centers=Nebraska Center for Energy Sciences Research, Center for Collaboration on Educational Partnerships
+
+# === ADMISSIONS ===
+application_process=Rolling admissions with priority deadline March 1
+tuition_in_state=$325 per credit hour for Nebraska residents
+tuition_out_of_state=$410 per credit hour for non-residents
+financial_aid=90.3% of freshmen receive financial aid
+average_scholarship=$12,696 average need-based scholarship for freshmen
+gpa_requirement=Minimum 2.0 GPA required for admission
+test_optional=Test optional for most programs
+
+# === CAMPUS LIFE ===
+housing=On-campus residence halls and apartment-style living available
+dining=Multiple dining halls including Casey Commons and Loper Landing food court
+student_orgs=Over 100 student clubs and organizations
+athletics=NCAA Division II, Nebraska-Kearney Lopers
+campus_safety=24/7 Public Safety department
+
+# === CANVAS ===
+canvas_overview=Canvas is a cloud-based Learning Management System (LMS) used at UNK to support teaching and learning by providing tools for assignments, grades, discussions, course materials, messaging, and collaboration.
+canvas_access=Students and faculty can access Canvas at canvas.unk.edu using their UNK username and password. The system is available 24/7.
+canvas_features=Key features include course calendars, assignment submissions, grading, discussions, messaging, analytics, peer reviews, rubrics, attendance tracking, and integration with educational apps.
+canvas_course_availability=Courses are automatically uploaded to Canvas before each term (Fall and Summer courses available April 1, Spring courses available October 15).
+canvas_mobile_app=Canvas offers mobile apps for both iOS and Android, allowing users to access courses, submit assignments, and receive notifications on the go.
+canvas_support=24/7 support is available through the Canvas Help feature within the platform, along with additional assistance from the UNK Academic Technology team.
+canvas_updates=Starting Fall 2026, UNK will transition to a unified Canvas system across all University of Nebraska campuses, providing a more integrated learning experience.
+canvas_usage=Canvas is used for both in-person and online courses, serving as a central hub for course communication, content delivery, and student engagement.
+
+# === ABOUT HISTORY ===
+about_founded=UNK was founded in 1905 as Kearney State Normal School with 117 students and 12 faculty members.
+about_became_college=Became Kearney State College in 1963, reflecting growth into a comprehensive liberal arts college.
+about_joined_un_system=Joined the University of Nebraska System in 1991, becoming UNK.
+about_centennial=Celebrated centennial in 2005 with enrollment exceeding 6,000 students.
+about_current_status=Now serves 7,000+ students with 81 undergraduate majors and 32 graduate programs.
+
+# === ABOUT MISSION ===
+about_mission=UNK is committed to providing accessible, affordable, and high-quality education in a supportive learning environment.
+about_vision=To be the premier student-centered university in the region, recognized for academic excellence and transformative learning.
+about_values=Student Success, Academic Excellence, Diversity & Inclusion, Community Engagement, Integrity, Innovation.
+
+# === ABOUT LEADERSHIP ===
+about_president=Dr. Doug Kristensen is President of the University of Nebraska System since 2014.
+about_chancellor=Dr. Mark Hagerott is UNK Chancellor since 2020, former Navy Captain with expertise in cybersecurity.
+about_academic_vp=Dr. Lisa Madsen is Vice Chancellor for Academic Affairs, overseeing all academic programs.
+about_finance_vp=Jason Kline is Vice Chancellor for Finance & Administration.
+
+# === ABOUT COLLEGES ===
+about_college_arts_sciences=College of Arts & Sciences: Largest college with 2,500+ students, 35+ majors. Dean: Dr. Jennifer Knapp.
+about_college_business=College of Business & Technology: AACSB-accredited, 1,800+ students, 20+ majors. Dean: Dr. John Orwig.
+about_college_education=College of Education: Nebraska's premier teacher education, 1,500+ students, 25+ majors. Dean: Dr. Jennifer McCaslin.
+about_college_fine_arts=College of Fine Arts & Humanities: 1,200+ students, 20+ majors in music, theatre, art, communication. Dean: Dr. Michael R. White.
+
+# === ABOUT ACCREDITATION ===
+about_accreditation=UNK is accredited by the Higher Learning Commission (HLC) since 1913, over 110 years of continuous accreditation.
+about_programmatic_accreditation=Additional accreditations include AACSB (Business), CAEP (Education), NASM (Music), and various professional certifications.
+
+# === ABOUT CAMPUS ===
+about_campus_size=UNK campus is 140 acres with 50+ buildings including academic facilities, residence halls, and recreational centers.
+about_location=Located at 2504 9th Ave, Kearney, NE 68849. Kearney has a population of 33,000.
+about_campus_features=Modern academic buildings, Otto Olsen Library, Health & Sports Center, Memorial Stadium, Student Union, residence halls.
+
+# === ABOUT ACHIEVEMENTS ===
+about_ranking=Ranked among Top 10 Midwest Regional Universities by U.S. News & World Report.
+about_value=Recognized as a Best Value College for excellent education at affordable price.
+about_job_placement=90%+ job placement rate within 6 months of graduation.
+about_student_faculty=19:1 student-to-faculty ratio with average class size of 28 students.
+
+# === FAQ ===
+q_where_is_unk=Where is UNK located?
+a_where_is_unk=UNK is located in Kearney, Nebraska, a safe and friendly city of 33,000 people, centrally located in the United States.
+
+q_parking=Where can I park on campus?
+a_parking=Visitor parking is available in lots V1-V3 near the Student Union. Daily permits cost $5 and can be purchased at the Public Safety office.
+
+q_majors=What majors does UNK offer?
+a_majors=UNK offers 81 undergraduate majors including Business, Education, Nursing, Psychology, Biology, Criminal Justice, and many more. We also offer 32 graduate programs.
+
+q_cost=How much does it cost to attend UNK?
+a_cost=Tuition is $325 per credit hour for Nebraska residents and $410 for out-of-state students. 90.3% of freshmen receive financial aid with an average scholarship of $12,696.
+
+q_housing=Is on-campus housing available?
+a_housing=Yes, UNK offers modern residence halls and apartment-style living options. Contact Housing at 308-865-8430 for more information.
+
+q_apply=How do I apply?
+a_apply=You can apply online through our website. We offer rolling admissions with a priority deadline of March 1. Contact Admissions at 308-865-8531 for assistance.
+
+q_tour=Can I visit campus?
+a_tour=Yes! We encourage prospective students to visit campus. You can schedule a tour through our Admissions office or attend one of our open house events.
+
+# === CONTACTS ===
+dept_admissions=admissions@unk.edu | 308-865-8531
+dept_financial_aid=financialaid@unk.edu | 308-865-8241
+dept_housing=housing@unk.edu | 308-865-8430
+dept_registrar=registrar@unk.edu | 308-865-8566
+dept_public_safety=publicsafety@unk.edu | 308-865-8911
+
+# === IMPORTANT DATES ===
+fall_semester=Late August to Mid-December
+spring_semester=Mid-January to Early May
+summer_session=June to August
+application_deadline=Rolling admissions, priority deadline March 1
+
+# === FAQ ADMISSIONS ===
+faq_admissions_requirements=Minimum 2.0 GPA required. ACT 20 or SAT 1030 recommended but not required for most programs. Official transcripts and application fee needed.
+faq_application_deadline=Rolling admissions year-round. Priority deadline March 1 for fall, November 1 for spring. Early application recommended for scholarships.
+faq_test_optional=Yes, UNK is test-optional for most undergraduate programs. Some programs like Education and Nursing may require scores for scholarships.
+faq_transfer_credits=UNK accepts transfer credits from regionally accredited institutions. Grades of C or better typically transfer. Contact Registrar at 308-865-8566.
+faq_acceptance_rate=Approximately 85-90% of applicants admitted. Open admissions policy for Nebraska residents meeting minimum requirements.
+
+# === FAQ TUITION ===
+faq_tuition_cost=2024-25: $325/credit hour Nebraska residents, $410/credit hour non-residents. Full-time semester (15 credits) approximately $4,875 in-state, $6,150 out-of-state.
+faq_financial_aid=Federal grants, state grants, institutional scholarships, work-study, and loans available. 90.3% of freshmen receive aid. Average freshman scholarship $12,696.
+faq_fafsa=Complete FAFSA at fafsa.gov using UNK school code 002558. Submit by March 1 for priority consideration. Financial Aid Office: 308-865-8241.
+faq_scholarships=Over $20 million in scholarships annually. Academic, talent-based, departmental, and need-based options. Apply through UNK scholarship portal.
+faq_student_debt=Average graduate carries approximately $24,000 in student loans, below national average.
+
+# === FAQ ACADEMICS ===
+faq_majors_count=81 undergraduate majors, 32 graduate programs, 23 pre-professional programs, numerous certificates. Popular: Business, Education, Nursing, Psychology, Criminal Justice.
+faq_student_faculty_ratio=19:1 student-to-faculty ratio. Average class size 28 students. Personalized attention guaranteed.
+faq_online_programs=Numerous online and hybrid programs available, especially at graduate level. Education, business, and healthcare programs often available online.
+faq_research=Undergraduate research encouraged through Office of Research Services. Faculty-led research, conference presentations, Nebraska Center for Energy Sciences Research access.
+faq_academic_support=Free tutoring at Academic Achievement Center, Writing Center, career counseling, disability services, academic advising. All included in student fees.
+
+# === FAQ CAMPUS LIFE ===
+faq_housing_required=First-year students living 50+ miles from campus must live on campus first year. After that, optional. 25% of students in residence halls.
+faq_dining=Casey Commons (all-you-care-to-eat), Loper Landing (food court), Starbucks, Einstein Bros, convenience stores. Meal plans for residence hall students.
+faq_student_orgs=Over 100 student organizations. Academic clubs, cultural orgs, Greek life, recreational sports, volunteer groups, special interest clubs.
+faq_athletics=NCAA Division II, MIAA conference. Football, basketball, volleyball, soccer, track, cross country, golf, tennis, softball. Home games at Memorial Stadium.
+faq_campus_safety=24/7 Public Safety patrol, emergency blue light phones, safety escorts, crime prevention programs. Kearney ranked among Nebraska's safest cities.
+
+# === FAQ VISITORS ===
+faq_campus_tours=Available Monday-Friday during academic year. Register at unk.edu/visit or call 308-865-8531. Includes campus highlights, residence halls, admissions meeting.
+faq_visitor_parking=Lots V1, V2, V3 near Student Union. Daily permits $5 at Public Safety (Neff Hall) or ParkMobile app. Free on weekends.
+faq_nearby_hotels=Numerous hotels within 5 minutes on Highway 30. Conference Services provides recommendations and group rates. Many offer shuttle service.
+faq_kearney_attractions=Great Platte River Road Archway, Museum of Nebraska Art, Fort Kearny State Park, Central Mall, local restaurants. City population 33,000.
+faq_best_visit_time=Fall (Sept-Oct) and Spring (Mar-Apr) ideal when classes in session. Avoid finals (mid-December, early May). Summer quieter but tours available.
